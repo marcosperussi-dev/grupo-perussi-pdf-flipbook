@@ -1,5 +1,8 @@
 # PDF Flipbook – Grupo Perussi
 
+
+![Tela do plugin](screenshots/grupo-perussi-pdf-flipbook.png)
+
 Plugin WordPress que exibe um PDF com **efeito de folhear páginas**, leve e rápido, com botão no editor de posts para inserir o PDF.
 
 - Shortcode `[grupo_perussi_pdf_flipbook url="..." titulo="..."]` (o antigo `[pdf_folheavel]` continua funcionando)
