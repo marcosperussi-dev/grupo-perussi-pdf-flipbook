@@ -1,0 +1,97 @@
+/* Grupo Perussi PDF Flipbook — visual no padrão do site (azul-marinho, creme, dourado) */
+.pf-wrap {
+    --pf-navy: #1B2F5A;
+    --pf-card: #FDFBF3;
+    --pf-border: #E8E0C8;
+    --pf-body: #555555;
+    font-family: Arial, Roboto, Helvetica, sans-serif;
+    max-width: 980px;
+    margin: 0 auto;
+    outline: none;
+}
+.pf-wrap * { box-sizing: border-box; }
+.pf-wrap:fullscreen {
+    background: #F2F2F2;
+    padding: 18px;
+    overflow-y: auto;
+}
+.pf-titulo {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--pf-navy);
+    margin: 0 0 14px;
+}
+.pf-palco {
+    background: var(--pf-card);
+    border: 1px solid var(--pf-border);
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(27, 47, 90, .08);
+    padding: 18px 12px;
+    position: relative;
+}
+.pf-livro {
+    margin: 0 auto;
+    width: 100%;
+}
+.pf-pagina {
+    background: #fff;
+    overflow: hidden;
+    box-shadow: inset 0 0 0 1px #EDE8DA;
+}
+.pf-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.pf-numero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: #C9BFA3;
+    font-size: 28px;
+    font-weight: bold;
+}
+.pf-status {
+    text-align: center;
+    color: var(--pf-body);
+    font-size: 15px;
+    padding: 60px 16px;
+}
+.pf-status a { color: #0D6EFD; font-weight: bold; }
+.pf-controles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 14px;
+}
+.pf-btn {
+    display: inline-block;
+    border: 1px solid var(--pf-border);
+    background: var(--pf-card);
+    color: var(--pf-navy);
+    border-radius: 999px;
+    padding: 9px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    text-decoration: none;
+}
+.pf-btn:hover { background: #F6EBC8; color: var(--pf-navy); }
+.pf-anterior, .pf-proxima {
+    background: var(--pf-navy);
+    border-color: var(--pf-navy);
+    color: #fff;
+}
+.pf-anterior:hover, .pf-proxima:hover { background: #243C6E; color: #fff; }
+.pf-indicador {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--pf-body);
+    min-width: 110px;
+    text-align: center;
+}
